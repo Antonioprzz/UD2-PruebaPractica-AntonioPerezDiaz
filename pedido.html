@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bar La Plaza</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bar La Plaza</h1>
+        <p>Pedido a domicilio</p>
+    </header>
+     <nav>
+        <ul>
+        <li><a href="index.html">Volver a la carta</a></li>
+        </ul>
+     </nav>
+    <main>
+        <h2>Datos del pedido</h2>
+            <label for="address">Dirección</label>
+            <br>
+            <textarea name="order" id="order" placeholder="Calle, número, piso, puerta"></textarea>
+            <br><br>
+
+            <label for="order">Pedido</label><br>
+            <textarea id="order" name="order" rows="4" cols="50" placeholder="Escribe aquí tu pedido..." required></textarea>
+            <br><br>
+
+            <label for="notes">Modo de pago</label><br>
+            <select id="payment" name="payment" required>
+                <option value="">Seleccione una opción</option>
+                <option value="cash">Efectivo</option>
+                <option value="card">Tarjeta</option>
+                <option value="bizum">Bizum</option>
+            </select><br><br>
+           <button type="submit" class="cta">Enviar pedido</button>
+        </form>
+    </main>
+    <footer>
+    <p>Horario de apertura: Lunes a Domingo, 12:00 - 23:00</p>
+    <p>Dirección: Calle Mayor, 12, Sevilla</p>
+    <a href="https://www.example.com">Reservas</a>
+</footer>
+</body>
+</html>
